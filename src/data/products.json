@@ -1,0 +1,223 @@
+{
+  "shop": {
+    "name": "Tui La Cao Ne",
+    "logo": "https://down-zl-vn.img.susercontent.com/vn-11134233-7r98o-lmdfaoq4dtjzf5_tn.webp",
+    "description": "Chuyên giày da cao cấp, quần áo thời trang phong cách Retro, Anh Quốc, Hàn Quốc. Sản phẩm tăng chiều cao, chất lượng cao.",
+    "rating": 4.9,
+    "followers": 15200,
+    "responseRate": 98,
+    "shopeeUrl": "https://shopee.vn/tuilacaone"
+  },
+  "products": [
+    {
+      "id": "1",
+      "name": "Giày Da Derby Tăng Chiều Cao 7cm Phong Cách Retro Cho Nam Nữ",
+      "price": 789000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lq1ufv1619vb79_tn.webp",
+      "rating": 5.0,
+      "sold": 39,
+      "shopeeUrl": "https://shopee.vn/Giày-Da-Derby-Tăng-Chiều-Cao-7cm-Phong-Cách-Retro-Cho-Nam-Nữ-i.299846088.24006373521",
+      "category": "Giày"
+    },
+    {
+      "id": "2",
+      "name": "Giày Derby Mũi Tròn Hack Dáng Phong Cách Anh Quốc",
+      "price": 815000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lq1vuez4rnzrf1_tn.webp",
+      "rating": 5.0,
+      "sold": 15,
+      "shopeeUrl": "https://shopee.vn/Giày-Derby-Mũi-Tròn-Hack-Dáng-Phong-Cách-Anh-Quốc-i.299846088.25856385382",
+      "category": "Giày"
+    },
+    {
+      "id": "3",
+      "name": "Giày Derby Niche Paris Dành Cho Nam Tăng Chiều Cao Phong Cách Anh Quốc Chất Da Siêu Đẹp",
+      "price": 960000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lxgov0advumzd7_tn.webp",
+      "rating": 4.0,
+      "sold": 5,
+      "shopeeUrl": "https://shopee.vn/Giày-Derby-Niche-Paris-Dành-Cho-Nam-Tăng-Chiều-Cao-Phong-Cách-Anh-Quốc-Chất-Da-Siêu-Đẹp-i.299846088.26454792529",
+      "category": "Giày"
+    },
+    {
+      "id": "4",
+      "name": "Giày Cat&Sofa Dread Locks Demin Chính Hãng (Sẵn Size 42)",
+      "price": 1650000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lmcy2tluptcv18_tn.webp",
+      "rating": 5.0,
+      "sold": 6,
+      "shopeeUrl": "https://shopee.vn/Giày-Cat-Sofa-Dread-Locks-Demin-Chính-Hãng-(-Sẵn-Size-42-)-i.299846088.23756575889",
+      "category": "Giày"
+    },
+    {
+      "id": "5",
+      "name": "Giày Cổ Cao Cho Nam Phong Cách Anh Quốc Tăng Chiều Cao, Đế Độn 5cm (Sẵn size 41, 42, 43)",
+      "price": 850000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lxi8hno70rff37_tn.webp",
+      "rating": 4.9,
+      "sold": 3,
+      "shopeeUrl": "https://shopee.vn/Giày-Cổ-Cao-Cho-Nam-Phong-Cách-Anh-Quốc-Tăng-Chiều-Cao-Đế-Độn-5cm-(-Sẵn-size-41-42-43-)-i.299846088.29304886356",
+      "category": "Giày"
+    },
+    {
+      "id": "6",
+      "name": "Áo Sơ Mi Phối Kim Loại Phong Cách Đường Phố Hàng Thiết Kế (Order)",
+      "price": 680000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lq1w0owg6y478b_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Áo-Sơ-Mi-Phối-Kim-Loại-Phong-Cách-Đường-Phố-Hàng-Thiết-Kế-(-Order-)-i.299846088.25306386042",
+      "category": "Áo"
+    },
+    {
+      "id": "7",
+      "name": "Giày Da Cao Cấp Phong Cách Trẻ Trung (Order)",
+      "price": 750000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lq1vfgi2rcjbe7_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Giày-Da-Cao-Cấp-Phong-Cách-Trẻ-Trung-(-Order-)-i.299846088.25856379707",
+      "category": "Giày"
+    },
+    {
+      "id": "8",
+      "name": "Giày Chelsea Boot Da Cho Nam Phong Cách Anh Quốc Khoá Kéo Đế Độn 6Cm Tăng Chiều Cao",
+      "price": 870000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lxtetu554yxlad_tn.webp",
+      "rating": 5.0,
+      "sold": 6,
+      "shopeeUrl": "https://shopee.vn/Giày-Chelsea-Boot-Da-Cho-Nam-Phong-Cách-Anh-Quốc-Khoá-Kéo-Đế-Độn-6Cm-Tăng-Chiều-Cao-i.299846088.27805519957",
+      "category": "Giày"
+    },
+    {
+      "id": "9",
+      "name": "Giày Lười Chất Liệu Da Cao Cấp Phong Cách Hàn Quốc Mũi Tròn Tăng Chiều Cao Cho Nam (Sẵn Size 39, 40, 41)",
+      "price": 750000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lxgpkp5w76qj7a_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Giày-Lười-Chất-Liệu-Da-Cao-Cấp-Phong-Cách-Hàn-Quốc-Mũi-Tròn-Tăng-Chiều-Cao-Cho-Nam-(-Sẵn-Size-39-40-41-)-i.299846088.24883221613",
+      "category": "Giày"
+    },
+    {
+      "id": "10",
+      "name": "Quần Jean Cạp Cao QC Unisex Form Rộng",
+      "price": 459000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lsohsvbw5gw4c0_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Quần-Jean-Cạp-Cao-QC-Unisex-Form-Rộng-i.299846088.25317833899",
+      "category": "Quần"
+    },
+    {
+      "id": "11",
+      "name": "Quần Jean Ống Rộng Túi Hộp Phong Cách Retro",
+      "price": 358000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lswekq0vrxcp22_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Quần-Jean-Ống-Rộng-Túi-Hộp-Phong-Cách-Retro-i.299846088.24869217442",
+      "category": "Quần"
+    },
+    {
+      "id": "12",
+      "name": "Quần Short Demin Nam Mùa Hè Phong Cách Retro",
+      "price": 345000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lswgbs1eqro978_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Quần-Short-Demin-Nam-Mùa-Hè-Phong-Cách-Retro-i.299846088.24669229381",
+      "category": "Quần"
+    },
+    {
+      "id": "13",
+      "name": "Giày Chelsea Boots Nam Mũi Vuông",
+      "price": 750000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lq1w0ovm6r4i26_tn.webp",
+      "rating": 4.0,
+      "sold": 6,
+      "shopeeUrl": "https://shopee.vn/Giày-Chelsea-Boots-Nam-Mũi-Vuông-i.299846088.25706385494",
+      "category": "Giày"
+    },
+    {
+      "id": "14",
+      "name": "Giày Bốt Martin Tăng Chiều Cao Cho Nam Nữ Đế Độn 7Cm Da PU Cao Cấp",
+      "price": 815000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lq1ufv0xdfiq0a_tn.webp",
+      "rating": 5.0,
+      "sold": 11,
+      "shopeeUrl": "https://shopee.vn/Giày-Bốt-Martin-Tăng-Chiều-Cao-Cho-Nam-Nữ-Đế-Độn-7Cm-Da-PU-Cao-Cấp-i.299846088.24106378969",
+      "category": "Giày"
+    },
+    {
+      "id": "15",
+      "name": "Giày Boot Da Cao Cấp Nam Nữ Kiểu Tây Ban Nha Tăng Chiều Cao Đế 6Cm",
+      "price": 1520000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lxtejn68453tc7_tn.webp",
+      "rating": 4.9,
+      "sold": 1,
+      "shopeeUrl": "https://shopee.vn/Giày-Boot-Da-Cao-Cấp-Nam-Nữ-Kiểu-Tây-Ban-Nha-Tăng-Chiều-Cao-Đế-6Cm-i.299846088.26605518996",
+      "category": "Giày"
+    },
+    {
+      "id": "16",
+      "name": "Giày Bốt Martin Tăng 11Cm Chiều Cao Cho Nữ",
+      "price": 510000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lrr65e5tbumc7d_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Giày-Bốt-Martin-Tăng-11Cm-Chiều-Cao-Cho-Nữ-i.299846088.24863580685",
+      "category": "Giày"
+    },
+    {
+      "id": "17",
+      "name": "Giày Derby Mũi Vuông Da Thật Phong Cách Anh Quốc Đế Cao 6Cm Tăng Chiều Cao",
+      "price": 760000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lxtfah3g7o4bd4_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Giày-Derby-Mũi-Vuông-Da-Thật-Phong-Cách-Anh-Quốc-Đế-Cao-6Cm-Tăng-Chiều-Cao-i.299846088.28955525478",
+      "category": "Giày"
+    },
+    {
+      "id": "18",
+      "name": "Quần Jean Nhiều Túi Hộp QC Unisex Form Rộng Phong Cách Hiphop",
+      "price": 459000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lsohsve4j2ro99_tn.webp",
+      "rating": 4.9,
+      "sold": 1,
+      "shopeeUrl": "https://shopee.vn/Quần-Jean-Nhiều-Túi-Hộp-QC-Unisex-Form-Rộng-Phong-Cách-hiphop-i.299846088.25467834119",
+      "category": "Quần"
+    },
+    {
+      "id": "19",
+      "name": "Túi Đeo Chéo Phong Cách Retro (Order)",
+      "price": 420000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lrb9ty4d18zodb_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Túi-Đeo-Chéo-Phong-Cách-Retro-(-Order-)-i.299846088.25812228727",
+      "category": "Túi xách"
+    },
+    {
+      "id": "20",
+      "name": "Quần Thể Thao Nữ Phong Cách Đường Phố",
+      "price": 285000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lstjyczp7vlwe9_tn.webp",
+      "rating": 4.9,
+      "sold": 0,
+      "shopeeUrl": "https://shopee.vn/Quần-Thể-Thao-Nữ-Phong-Cách-Đường-Phố-i.299846088.25268726701",
+      "category": "Quần"
+    },
+    {
+      "id": "21",
+      "name": "Giày Bốt Da Phối Dây Phong Cách Retro (Order)",
+      "price": 850000,
+      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lq1v68t4kxxu51_tn.webp",
+      "rating": 5.0,
+      "sold": 2,
+      "shopeeUrl": "https://shopee.vn/Giày-Bốt-Da-Phối-Dây-Phong-Cách-Retro-(-Order-)-i.299846088.25456379155",
+      "category": "Giày"
+    }
+  ]
+}
